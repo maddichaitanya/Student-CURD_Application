@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Built-By: Chaitanya Maddi
+Build-Jdk: 17.0.9
+Implementation-Title: CURDApplication
+Implementation-Version: 0.0.1-SNAPSHOT
+Implementation-Vendor-Id: CURDApplication
+Implementation-URL: http://www.example.com
+Created-By: Maven Integration for Eclipse
+
